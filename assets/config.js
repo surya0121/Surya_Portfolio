@@ -4,7 +4,7 @@
 window.SITE_CONFIG = {
   /* Case studies: paste each verified Google Docs link (must start with https://).
      Leave a value empty to show a "Case Study Coming Soon" button. Each project needs its own document. */
-  MOMCARE_CASE_STUDY_URL: "",
+  MOMCARE_CASE_STUDY_URL: "https://docs.google.com/document/d/1I3ezeRd7c0sgvJw1rr9_cDUvZS7oT04ThoZUhtzNNQc/edit?usp=sharing",
   BUILDTRACK_CASE_STUDY_URL: "",
   FLORACONNECT_CASE_STUDY_URL: "",
 
